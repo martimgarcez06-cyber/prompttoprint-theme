@@ -1,0 +1,23 @@
+{
+  "_doc": "PromptToPrint launch collections. Import via Shopify Admin (Products → Collections → Add) or via the Shopify Admin GraphQL API (collectionCreate mutation). Body HTML is intentionally placeholder — Copywriter ships final copy in CW-2. Image is intentionally empty — Designer ships hero imagery in DS-2.",
+  "collections": [
+    {
+      "title": "Custom Black Oversized Hoodie",
+      "handle": "ptp-hood-blk",
+      "description": "<p>Heavyweight oversized hoodie, DTG-printed in the EU. AI co-create your design at checkout. Placeholder copy — final wording from CW-2.</p>",
+      "templateSuffix": "ptp-hood-blk",
+      "published": false,
+      "image": null,
+      "products": []
+    },
+    {
+      "title": "Custom Black Heavyweight T-shirt",
+      "handle": "ptp-tee-blk",
+      "description": "<p>Heavyweight black tee, DTG-printed in the EU. AI co-create your design at checkout. Placeholder copy — final wording from CW-2.</p>",
+      "templateSuffix": "ptp-tee-blk",
+      "published": false,
+      "image": null,
+      "products": []
+    }
+  ]
+}

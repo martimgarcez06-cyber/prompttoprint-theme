@@ -1,0 +1,28 @@
+# OS generated files #
+######################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.shopify
+
+# Environment files — never commit
+.env
+.env.local
+.env.*.local
+
+# Node (in case dev tooling lands here)
+node_modules/
+npm-debug.log*
+
+# Editor
+.idea/
+*.swp
+
+# Paperclip workspace artefacts (this directory doubles as the agent project workspace)
+plan.md
+memory/
+.paperclip/
